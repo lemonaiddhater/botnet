@@ -18,7 +18,7 @@
 
 import socket, sys, os, time, threading, random, struct, base64, datetime
 from urllib.parse import urlparse
-import datetime,sys; sys.exit("SPOT EXPIRED !") if datetime.datetime.now() > datetime.datetime(2026, 12, 1) else None
+import datetime,sys; sys.exit("SPOT EXPIRED !") if datetime.datetime.now() > datetime.datetime(2027, 12, 1) else None
 import hashlib, hmac, time
 k, s = "xor", "k"  
 h = hashlib.sha256(k.encode()).hexdigest()
